@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PakiBoom: Empacote as Compras</title>
+<meta name="description" content="Quebra-cabeça de encaixar as compras na sacola: 100 fases, 3 modos de desafio, desafio diário e um mercadinho para decorar. Grátis no Google Play.">
+<meta property="og:title" content="PakiBoom: Empacote as Compras">
+<meta property="og:description" content="Quebra-cabeça de encaixar as compras na sacola: 100 fases e desafio diário.">
+<meta property="og:image" content="https://devblack21.github.io/pakiboom/img/feature_pt_BR.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--roxo:#6f2bb5;--roxo2:#8f45d6;--ouro:#ffc928;--laranja:#ff9214;--txt:#2b1d3a;--suave:#f6f0fd;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--txt);background:var(--suave);line-height:1.6}
+a{color:var(--roxo)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header.hero{background:linear-gradient(160deg,var(--roxo) 0%,var(--roxo2) 100%);color:#fff;padding:20px 0 56px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:700;color:#fff;text-decoration:none}
+.marca img{width:40px;height:40px;border-radius:10px}
+.idioma button{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:4px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+.idioma button[aria-pressed="true"]{background:#fff;color:var(--roxo)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;margin-top:40px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:0 0 16px}
+.hero p.lead{font-size:1.15rem;margin:0 0 28px;opacity:.95}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ouro);color:#3a2000;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:14px;box-shadow:0 4px 0 var(--laranja)}
+.btn:hover{filter:brightness(1.05)}
+.btn svg{width:22px;height:22px}
+.nota{font-size:.85rem;opacity:.85;margin-top:12px}
+.hero-img img{width:100%;height:auto;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.25);display:block}
+section{padding:56px 0}
+h2{font-size:1.7rem;margin:0 0 24px;color:var(--roxo)}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.feat{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(111,43,181,.08)}
+.feat h3{margin:0 0 6px;font-size:1.1rem}
+.feat p{margin:0;font-size:.95rem}
+.shots{display:flex;gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
+.shots img{height:440px;width:auto;border-radius:16px;scroll-snap-align:start;box-shadow:0 6px 18px rgba(0,0,0,.15);flex:none}
+footer{background:#2b1d3a;color:#e9defa;padding:32px 0;font-size:.9rem}
+footer a{color:var(--ouro)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+html[lang="pt-BR"] [data-l="en"],html[lang="en"] [data-l="pt"]{display:none!important}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:1fr;gap:28px;margin-top:28px}
+  .shots img{height:360px}
+  section{padding:40px 0}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="marca" href="./"><img src="img/icon.png" alt="">PakiBoom</a>
+      <div class="idioma" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set="pt-BR">PT</button>
+        <button type="button" data-set="en">EN</button>
+      </div>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1 data-l="pt">Empacote as compras e encaixe tudo na sacola</h1>
+        <h1 data-l="en">Pack the groceries and fit everything in the bag</h1>
+        <p class="lead" data-l="pt">Um quebra-cabeça leve e satisfatório: arraste, gire e encaixe leite, pão, melancia e muito mais. 100 fases, desafios diários e um mercadinho só seu para decorar.</p>
+        <p class="lead" data-l="en">A relaxing, satisfying puzzle: drag, rotate and fit milk, bread, watermelon and more. 100 levels, daily challenges and your own little market to decorate.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.pakiboom.game">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.6l16-9.2c.4-.2.4-.9 0-1.1l-16-9.2c-.4-.3-.9 0-.9.5z"/></svg>
+          <span data-l="pt">Jogar grátis no Google Play</span><span data-l="en">Play free on Google Play</span>
+        </a>
+        <p class="nota" data-l="pt">Grátis, com anúncios e compras opcionais. Funciona offline.</p>
+        <p class="nota" data-l="en">Free, with ads and optional purchases. Works offline.</p>
+      </div>
+      <div class="hero-img">
+        <img data-l="pt" src="img/feature_pt_BR.webp" width="1024" height="500" alt="PakiBoom: Empacote as Compras">
+        <img data-l="en" src="img/feature_en.webp" width="1024" height="500" alt="PakiBoom: Pack the Groceries">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2 data-l="pt">O que tem no jogo</h2><h2 data-l="en">What's inside</h2>
+      <div class="feats">
+        <div class="feat">
+          <h3 data-l="pt">100 fases em 9 áreas</h3><h3 data-l="en">100 levels in 9 areas</h3>
+          <p data-l="pt">Do Parque e da Feira Livre até a Montanha Nevada e a Cidade Grande, com relógio, limite de movimentos e produtos novos.</p>
+          <p data-l="en">From the Park and the Street Market to the Snowy Mountain and the Big City, with timers, move limits and new products.</p>
+        </div>
+        <div class="feat">
+          <h3 data-l="pt">3 modos de desafio</h3><h3 data-l="en">3 challenge modes</h3>
+          <p data-l="pt">Repõe Já!, Caixa Rápido e Memória da Feira, com ranking no Google Play Games.</p>
+          <p data-l="en">Restock Rush, Quick Checkout and Market Memory, with Google Play Games leaderboards.</p>
+        </div>
+        <div class="feat">
+          <h3 data-l="pt">Meu Mercadinho</h3><h3 data-l="en">My Little Market</h3>
+          <p data-l="pt">Monte e decore sua lojinha com mais de 130 itens: prateleiras, toldos, balcões, pets e mascotes.</p>
+          <p data-l="en">Build and decorate your shop with 130+ items: shelves, awnings, counters, pets and mascots.</p>
+        </div>
+        <div class="feat">
+          <h3 data-l="pt">Prêmios todo dia</h3><h3 data-l="en">Rewards every day</h3>
+          <p data-l="pt">Desafio do Dia, Meta da Semana, presente diário e conquistas. Progresso salvo na nuvem.</p>
+          <p data-l="en">Daily Challenge, Weekly Goal, daily gift and achievements. Progress saved to the cloud.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2 data-l="pt">Capturas de tela</h2><h2 data-l="en">Screenshots</h2>
+      <div class="shots">
+        <img src="img/01_arraste_e_encaixe.webp" width="540" height="1080" loading="lazy" alt="">
+        <img src="img/02_100_fases.webp" width="540" height="1080" loading="lazy" alt="">
+        <img src="img/03_areas.webp" width="540" height="1080" loading="lazy" alt="">
+        <img src="img/04_mercadinho.webp" width="540" height="1080" loading="lazy" alt="">
+        <img src="img/05_repoe_ja.webp" width="540" height="1080" loading="lazy" alt="">
+        <img src="img/06_presente_diario.webp" width="540" height="1080" loading="lazy" alt="">
+        <img src="img/07_fase_concluida.webp" width="540" height="1080" loading="lazy" alt="">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>PakiBoom &middot; devblack21 games</span>
+    <span>
+      <a href="privacy.html"><span data-l="pt">Política de Privacidade</span><span data-l="en">Privacy Policy</span></a>
+      &nbsp;&middot;&nbsp;
+      <span data-l="pt">Contato:</span><span data-l="en">Contact:</span>
+      <a href="mailto:bastacompilar@gmail.com">bastacompilar@gmail.com</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var html=document.documentElement;
+  function set(l){
+    html.lang=l;
+    document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+    try{localStorage.setItem('pakiboom-lang',l)}catch(e){}
+  }
+  var saved=null;try{saved=localStorage.getItem('pakiboom-lang')}catch(e){}
+  set(saved||((navigator.language||'pt').toLowerCase().indexOf('pt')===0?'pt-BR':'en'));
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+})();
+</script>
+</body>
+</html>
