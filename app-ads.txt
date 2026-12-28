@@ -6,6 +6,7 @@ bidmachine.io, 1, DIRECT
 bidmachine.io, 466, DIRECT
 #AdMob
 #Meta-Audience
+facebook.com, 1221441386903835, RESELLER, c3e20eee3f780d68
 #Add other networks if applicable
 #Resellers
 152media.info, 152M312, RESELLER
